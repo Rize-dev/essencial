@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Implantação Essencial | Sua empresa digital em poucos dias — Multset</title>
+<meta name="description" content="Resolva o principal desafio do seu negócio com uma solução digital sob medida. A partir de R$ 1.497. Entrega rápida, 30 dias de suporte.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI', system-ui, -apple-system, sans-serif; color:#1a1a1a; line-height:1.6; background:#fff; }
+  .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+  
+  /* HERO */
+  .hero { background:linear-gradient(135deg,#0a1f44 0%,#1e3a8a 100%); color:#fff; padding:80px 20px; text-align:center; }
+  .hero .badge { display:inline-block; background:#f59e0b; color:#0a1f44; padding:8px 20px; border-radius:30px; font-weight:700; font-size:14px; margin-bottom:20px; letter-spacing:1px; }
+  .hero h1 { font-size:44px; font-weight:800; line-height:1.2; margin-bottom:20px; }
+  .hero h1 span { color:#f59e0b; }
+  .hero p.sub { font-size:20px; max-width:780px; margin:0 auto 30px; opacity:.95; }
+  .hero .pain { background:rgba(255,255,255,.08); border-left:4px solid #f59e0b; padding:20px; max-width:700px; margin:30px auto; text-align:left; border-radius:6px; }
+  .cta { display:inline-block; background:#f59e0b; color:#0a1f44; padding:18px 40px; font-size:18px; font-weight:800; text-decoration:none; border-radius:8px; text-transform:uppercase; letter-spacing:1px; box-shadow:0 8px 24px rgba(245,158,11,.4); transition:transform .2s; }
+  .cta:hover { transform:translateY(-3px); }
+  .cta-sub { display:block; margin-top:10px; font-size:13px; opacity:.8; }
+  
+  /* SECTIONS */
+  section { padding:70px 20px; }
+  h2 { font-size:34px; color:#0a1f44; margin-bottom:20px; text-align:center; font-weight:800; }
+  h2 span { color:#f59e0b; }
+  .lead { text-align:center; font-size:18px; max-width:780px; margin:0 auto 40px; color:#444; }
+  
+  /* DOR */
+  .dor { background:#fff7ed; }
+  .dor-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; margin-top:30px; }
+  .dor-card { background:#fff; padding:25px; border-radius:10px; border-top:4px solid #dc2626; box-shadow:0 4px 12px rgba(0,0,0,.06); }
+  .dor-card .icon { font-size:32px; margin-bottom:10px; }
+  .dor-card h3 { color:#dc2626; font-size:18px; margin-bottom:8px; }
+  
+  /* SOLUÇÃO */
+  .solucao-box { background:#f0f9ff; border:2px solid #0a1f44; border-radius:12px; padding:40px; margin:30px auto; max-width:900px; }
+  .solucao-box p { font-size:18px; margin-bottom:15px; }
+  .solucao-box strong { color:#0a1f44; }
+  
+  /* SERVIÇOS */
+  .servicos-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:15px; margin-top:30px; }
+  .servico { background:#fff; padding:20px; border-radius:8px; border:1px solid #e5e7eb; display:flex; align-items:center; gap:12px; transition:all .2s; }
+  .servico:hover { border-color:#f59e0b; transform:translateY(-2px); box-shadow:0 6px 16px rgba(0,0,0,.08); }
+  .servico .check { background:#10b981; color:#fff; width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; flex-shrink:0; }
+  
+  /* COMO FUNCIONA */
+  .passos { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; margin-top:30px; }
+  .passo { text-align:center; padding:25px 20px; background:#f9fafb; border-radius:10px; }
+  .passo .num { width:50px; height:50px; background:#0a1f44; color:#f59e0b; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:22px; font-weight:800; margin:0 auto 15px; }
+  .passo h4 { color:#0a1f44; margin-bottom:8px; }
+  
+  /* INCLUSO vs NÃO INCLUSO */
+  .incluso-wrap { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:30px; }
+  .incl-col { padding:30px; border-radius:10px; }
+  .incl-col.sim { background:#ecfdf5; border:2px solid #10b981; }
+  .incl-col.nao { background:#fef2f2; border:2px solid #dc2626; }
+  .incl-col h3 { margin-bottom:15px; font-size:20px; }
+  .incl-col.sim h3 { color:#10b981; }
+  .incl-col.nao h3 { color:#dc2626; }
+  .incl-col ul { list-style:none; }
+  .incl-col li { padding:8px 0; padding-left:28px; position:relative; }
+  .incl-col.sim li::before { content:"✓"; position:absolute; left:0; color:#10b981; font-weight:700; }
+  .incl-col.nao li::before { content:"✗"; position:absolute; left:0; color:#dc2626; font-weight:700; }
+  
+  /* COMPARAÇÃO */
+  .comparacao { background:#0a1f44; color:#fff; }
+  .comparacao h2 { color:#fff; }
+  .comp-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; margin-top:30px; max-width:900px; margin-left:auto; margin-right:auto; }
+  .comp-col { padding:30px; border-radius:10px; }
+  .comp-col.agora { background:#dc2626; }
+  .comp-col.depois { background:#10b981; }
+  .comp-col h3 { font-size:22px; margin-bottom:15px; }
+  .comp-col ul { list-style:none; }
+  .comp-col li { padding:8px 0; border-bottom:1px solid rgba(255,255,255,.2); }
+  
+  /* INVESTIMENTO */
+  .investimento { background:#f0f9ff; text-align:center; }
+  .price-box { background:#fff; border:2px solid #0a1f44; border-radius:12px; padding:40px; max-width:600px; margin:0 auto; box-shadow:0 10px 30px rgba(10,31,68,0.1); }
+  .price-box .valor { font-size:56px; font-weight:800; color:#0a1f44; line-height:1; margin:10px 0; }
+  .price-box .valor span { font-size:24px; }
+  .price-box .ancora { color:#dc2626; font-weight:700; font-size:15px; margin-top:15px; display:block; }
+  
+  /* GARANTIA */
+  .garantia { background:#fffbeb; text-align:center; }
+  .garantia-box { max-width:800px; margin:0 auto; border:3px dashed #f59e0b; padding:40px 30px; border-radius:12px; }
+  .garantia .selo { font-size:60px; margin-bottom:10px; }
+  .garantia .upsell-box { margin-top:25px; background:#fff; padding:20px; border-radius:8px; border-left:4px solid #0a1f44; text-align:left; max-width:700px; margin-left:auto; margin-right:auto; }
+  
+  /* FAQ */
+  .faq-item { background:#f9fafb; padding:20px 25px; border-radius:8px; margin-bottom:12px; }
+  .faq-item h4 { color:#0a1f44; margin-bottom:8px; font-size:17px; }
+  
+  /* CTA FINAL */
+  .cta-final { background:linear-gradient(135deg,#0a1f44 0%,#1e3a8a 100%); color:#fff; text-align:center; padding:80px 20px; }
+  .cta-final h2 { color:#fff; }
+  .urgencia { display:inline-block; background:#dc2626; color:#fff; padding:10px 25px; border-radius:30px; font-weight:700; margin-bottom:20px; animation:pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.05);} }
+  
+  /* RESPONSIVO */
+  @media(max-width:768px){
+    .hero h1 { font-size:30px; }
+    .hero p.sub { font-size:17px; }
+    h2 { font-size:26px; }
+    .incluso-wrap, .comp-grid { grid-template-columns:1fr; }
+    .price-box .valor { font-size:42px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="badge">⚡ VAGAS LIMITADAS — JULHO/2026</span>
+    <h1>Sua empresa ainda está <span>na idade da pedra</span> enquanto seus concorrentes lucram com o digital?</h1>
+    <p class="sub">A <strong>Implantação Essencial</strong> resolve o principal desafio do seu negócio em poucos dias — com uma solução digital sob medida, sem projeto interminável e sem complicação.</p>
+    <div class="pain">
+      <strong>🚨 Verdade dura:</strong> cada dia que sua empresa opera sem tecnologia adequada, você está entregando clientes, margem e relevância para quem já se moveu. E o pior: você nem percebe que está perdendo.
+    </div>
+    <a href="#investimento" class="cta">Quero resolver isso agora →</a>
+    <span class="cta-sub">Resposta em até 2h úteis • Sem compromisso</span>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="container">
+    <h2>Você <span>reconhece</span> algum desses cenários?</h2>
+    <p class="lead">Se respondeu "sim" para pelo menos um deles, você já está pagando caro por não agir.</p>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <div class="icon">📉</div>
+        <h3>Perdendo vendas todo dia</h3>
+        <p>Clientes procuram sua empresa no Google e não te encontram. Ou encontram um site que parece abandonado. Eles compram do concorrente.</p>
+      </div>
+      <div class="dor-card">
+        <div class="icon">⏳</div>
+        <h3>Processos manuais que travam tudo</h3>
+        <p>Sua equipe perde horas com tarefas repetitivas que poderiam estar automatizadas. Tempo é dinheiro — e você está queimando os dois.</p>
+      </div>
+      <div class="dor-card">
+        <div class="icon">📞</div>
+        <h3>Atendimento que não responde</h3>
+        <p>Clientes mandam mensagem fora do horário e ninguém responde. Resultado: eles vão embora e você nem fica sabendo.</p>
+      </div>
+      <div class="dor-card">
+        <div class="icon">📊</div>
+        <h3>Gestão no "achismo"</h3>
+        <p>Você toma decisões sem dados reais. Sem dashboard, sem indicadores, sem visão clara do que está dando lucro — e do que está drenando caixa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÃO -->
+<section>
+  <div class="container">
+    <h2>A boa notícia: existe um <span>caminho curto</span>.</h2>
+    <div class="solucao-box">
+      <p>A <strong>Implantação Essencial</strong> foi desenhada para empresas que precisam resolver <strong>uma necessidade específica</strong> com tecnologia — sem contratar um projeto gigante, sem gastar uma fortuna, sem esperar meses.</p>
+      <p>Você escolhe <strong>uma solução</strong>. Nós entregamos <strong>pronta, testada e funcionando</strong>. Simples assim.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section style="background:#f9fafb;">
+  <div class="container">
+    <h2>Escolha <span>uma solução</span> para destravar seu negócio</h2>
+    <p class="lead">Cada uma delas resolve um problema real. Qual é o seu?</p>
+    <div class="servicos-grid">
+      <div class="servico"><span class="check">✓</span><span>Site Institucional profissional</span></div>
+      <div class="servico"><span class="check">✓</span><span>Landing Page de alta conversão</span></div>
+      <div class="servico"><span class="check">✓</span><span>One Page estratégica</span></div>
+      <div class="servico"><span class="check">✓</span><span>Chatbot de atendimento 24h</span></div>
+      <div class="servico"><span class="check">✓</span><span>Agente de IA para atendimento</span></div>
+      <div class="servico"><span class="check">✓</span><span>Dashboard gerencial personalizado</span></div>
+      <div class="servico"><span class="check">✓</span><span>Automação de processos</span></div>
+      <div class="servico"><span class="check">✓</span><span>Integração entre sistemas</span></div>
+      <div class="servico"><span class="check">✓</span><span>Configuração Google Meu Negócio</span></div>
+      <div class="servico"><span class="check">✓</span><span>Configuração de ferramentas Google</span></div>
+      <div class="servico"><span class="check">✓</span><span>Outras soluções sob análise</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section>
+  <div class="container">
+    <h2>Como funciona — <span>sem mistério</span></h2>
+    <p class="lead">Um processo simples, transparente e rápido. Você acompanha tudo.</p>
+    <div class="passos">
+      <div class="passo">
+        <div class="num">1</div>
+        <h4>Contratação</h4>
+        <p>Você confirma a compra e agenda a reunião inicial.</p>
+      </div>
+      <div class="passo">
+        <div class="num">2</div>
+        <h4>Levantamento</h4>
+        <p>Reunião para entender sua necessidade, definir escopo e coletar informações.</p>
+      </div>
+      <div class="passo">
+        <div class="num">3</div>
+        <h4>Desenvolvimento</h4>
+        <p>Construímos a solução com acompanhamento em tempo real.</p>
+      </div>
+      <div class="passo">
+        <div class="num">4</div>
+        <h4>Testes e entrega</h4>
+        <p>Validação, treinamento básico e implantação completa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INCLUSO / NÃO INCLUSO -->
+<section style="background:#f9fafb;">
+  <div class="container">
+    <h2>O que está <span>incluso</span> — e o que não está</h2>
+    <p class="lead">Transparência total. Sem letra miúda.</p>
+    <div class="incluso-wrap">
+      <div class="incl-col sim">
+        <h3>✓ Você recebe</h3>
+        <ul>
+          <li>Reunião de levantamento de requisitos</li>
+          <li>Desenvolvimento da solução contratada</li>
+          <li>Testes e validação completa</li>
+          <li>Entrega e implantação</li>
+          <li>Treinamento básico para utilização</li>
+          <li>30 dias de suporte após a entrega</li>
+        </ul>
+      </div>
+      <div class="incl-col nao">
+        <h3>✗ Não está incluso</h3>
+        <ul>
+          <li>Novas funcionalidades após a entrega</li>
+          <li>Alterações fora do escopo aprovado</li>
+          <li>Suporte contínuo após os 30 dias</li>
+          <li>Evolução do projeto</li>
+          <li>Manutenção mensal</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARAÇÃO -->
+<section class="comparacao">
+  <div class="container">
+    <h2>A pergunta que você precisa se fazer <span style="color:#f59e0b;">agora</span></h2>
+    <p class="lead" style="color:#fff;">Daqui a 6 meses, você vai olhar para trás e agradecer por ter começado — ou vai se arrepender de ter adiado mais uma vez?</p>
+    <div class="comp-grid">
+      <div class="comp-col agora">
+        <h3>❌ Se você NÃO agir</h3>
+        <ul>
+          <li>Concorrentes continuam roubando seus clientes</li>
+          <li>Processos manuais seguem consumindo tempo e dinheiro</li>
+          <li>Atendimento continua perdendo leads</li>
+          <li>Sua empresa fica cada vez mais para trás</li>
+        </ul>
+      </div>
+      <div class="comp-col depois">
+        <h3>✅ Se você AGIR agora</h3>
+        <ul>
+          <li>Presença digital profissional em poucos dias</li>
+          <li>Processos automatizados e eficientes</li>
+          <li>Atendimento 24h com IA ou chatbot</li>
+          <li>Porta de entrada para a transformação digital</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTIMENTO (NOVO) -->
+<section class="investimento" id="investimento">
+  <div class="container">
+    <h2>Um investimento que se <span>paga sozinho</span></h2>
+    <p class="lead">Sem surpresas, sem letras miúdas. Transparência total desde o primeiro contato.</p>
+    
+    <div class="price-box">
+      <p style="font-size: 18px; color: #666; margin-bottom: 5px;">Projetos a partir de</p>
+      <div class="valor">R$ 1.497<span>,00</span></div>
+      <p style="margin-top: 20px; font-size: 16px; color: #444; line-height: 1.5;">
+        O valor final será definido de acordo com o escopo e as funcionalidades necessárias para o seu negócio.
+      </p>
+      <span class="ancora">💡 Pense no custo de <em>não</em> ter isso funcionando hoje.</span>
+      
+      <a href="#contratar" class="cta" style="margin-top: 30px; width: 100%; text-align: center;">Quero meu orçamento personalizado →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#f9fafb;">
+  <div class="container" style="max-width:800px;">
+    <h2>Perguntas <span>frequentes</span></h2>
+    <div class="faq-item">
+      <h4>Quanto tempo leva para entregar?</h4>
+      <p>Depende da solução escolhida, mas a maioria das implantações fica pronta em poucos dias úteis após a reunião de levantamento.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Preciso ter conhecimento técnico?</h4>
+      <p>Não. Nós cuidamos de tudo. Ao final, você recebe treinamento básico para usar a solução com tranquilidade.</p>
+    </div>
+    <div class="faq-item">
+      <h4>E se eu precisar de algo além dos 30 dias de suporte?</h4>
+      <p>Sem problema. É exatamente para isso que servem os planos de acompanhamento da Multset, garantindo que sua solução evolua junto com seu negócio.</p>
+    </div>
+    <div class="faq-item">
+      <h4>O valor de R$ 1.497,00 é fixo?</h4>
+      <p>Este é o valor inicial para as soluções mais diretas. O valor final é definido após a reunião de levantamento, quando entendemos exatamente o escopo e as funcionalidades que você precisa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="contratar">
+  <div class="container">
+    <span class="urgencia">⚠️ ÚLTIMAS VAGAS DE JULHO</span>
+    <h2 style="color:#fff;">Pare de adiar. <span style="color:#f59e0b;">Comece agora.</span></h2>
+    <p class="lead" style="color:#fff;">Cada dia parado custa clientes, receita e relevância. A Implantação Essencial é a forma mais rápida, profissional e sem complicação de colocar sua empresa nos trilhos digitais.</p>
+    <p style="color:#fff; margin-bottom:30px; font-size:17px;"><strong>Se você sair desta página e não fizer nada, amanhã vai estar exatamente no mesmo lugar — só que mais para trás.</strong></p>
+    <a href="#" class="cta">Quero minha Implantação Essencial →</a>
+    <span class="cta-sub" style="color:#fff; opacity:.8;">Resposta em até 2h úteis • Sem compromisso inicial</span>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer style="background:#0a1f44; color:#fff; padding:30px 20px; text-align:center;">
+  <p><strong>Multset</strong> — Transformação digital sem complicação.</p>
+  <p style="font-size:13px; opacity:.7; margin-top:10px;">© 2026 Multset. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
